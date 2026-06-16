@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Salesforce Basic Suite">
+    <test name="Salesforce Modular Tests">
+        <classes>
+            <class name="com.basics.test.SalesforceLoginTest" />
+            <class name="com.basics.test.SalesforceUserMenuTest" />
+            <class name="com.basics.test.SalesforceAccountsTest" />
+        </classes>
+    </test>
+</suite>
